@@ -23,7 +23,7 @@ lcms2:
 libdovi:
 - '3'
 shaderc:
-- '2026.4'
+- '2026.5'
 target_platform:
 - linux-aarch64
 xxhash:
