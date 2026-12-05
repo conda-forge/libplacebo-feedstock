@@ -25,7 +25,7 @@ requirements:
     - jinja2
     - meson
     - ninja
-    - pkg-config
+    - pkgconf
     - python <3.13 # pins python to compatible version for meson
   host:
     - fast_float
@@ -54,7 +54,7 @@ tests:
       - pkg-config --exists libplacebo
     requirements:
       run:
-        - pkg-config
+        - pkgconf
 
 about:
   license: LGPL-2.1-or-later
